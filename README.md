@@ -1,4 +1,4 @@
-# UZDoom Builds - x86-64-v3
+# UZDoom Builds - x86-64-v3 (Win64)
 
 **Use these builds at your own risk. Only quick testing was performed!!**
 
